@@ -1,0 +1,28 @@
+:root{--bg:#fbf7f4;--card:#ffffff;--ink:#3b3434;--muted:#857a76;--accent:#c4958e;--accent-soft:#f1e3df;--line:#eadfd9}
+@media (prefers-color-scheme:dark){:root{--bg:#1f1b1b;--card:#2a2424;--ink:#f1e8e4;--muted:#b3a6a1;--accent:#d9a9a1;--accent-soft:#3a2f2d;--line:#3d3434}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;line-height:1.7;font-size:17px}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;font-weight:500;line-height:1.2;margin:0 0 .5em}
+h1{font-size:2.8rem}h2{font-size:1.9rem}h3{font-size:1.35rem}
+a{color:var(--accent)}
+header{border-bottom:1px solid var(--line)}
+.bar{max-width:880px;margin:0 auto;padding:18px 22px;display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between}
+.logo{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.4rem;color:var(--ink);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+nav a{color:var(--muted);text-decoration:none;padding:4px 0;border-bottom:1px solid transparent;font-size:.95rem}
+nav a:hover,nav a.active{color:var(--ink);border-bottom-color:var(--accent)}
+main{max-width:880px;margin:0 auto;padding:44px 22px 70px}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.75rem;color:var(--accent);margin:0 0 14px}
+.lead{font-size:1.15rem;color:var(--muted);max-width:620px}
+.btn{display:inline-block;margin:12px 10px 0 0;padding:11px 22px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-size:.95rem}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none;margin:12px 0 0}
+.chips li{background:var(--accent-soft);padding:5px 14px;border-radius:999px;font-size:.9rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin:0 0 28px}
+.card img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);margin:0 0 16px}
+.tag{font-size:.8rem;color:var(--muted);margin:0 0 6px}
+.job{border-left:2px solid var(--accent);padding-left:18px;margin:18px 0}
+.job p{margin:.2em 0}
+footer{border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:.85rem;padding:22px}
+@media (max-width:560px){body{font-size:16px}h1{font-size:2.2rem}main{padding:32px 18px 56px}.bar{padding:14px 18px}}
